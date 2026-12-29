@@ -7,7 +7,7 @@ A delightful Node.js CLI tool that generates hilarious, witty, and absurd one-se
 ## Usage
 
 ```bash
-node index.js
+node main.js
 ```
 
 ## License

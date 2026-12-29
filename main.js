@@ -1,4 +1,4 @@
-#!/usr/bin/env node
+#!/usr/bin/env ts-node
 
 /**
  * Umbrella Breakup Excuse Generator
@@ -49,3 +49,4 @@ if (require.main === module) {
 }
 
 module.exports = { generateExcuse };
+

@@ -1,5 +1,5 @@
 const assert = require('assert');
-const { generateExcuse } = require('./index.js');
+const { generateExcuse } = require('./main.js');
 
 console.log('Running tests for umbrella excuse generator...');
 
