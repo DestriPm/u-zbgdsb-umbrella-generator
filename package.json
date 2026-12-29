@@ -1,0 +1,23 @@
+{
+  "name": "umbrella-excuse-generator",
+  "version": "1.0.1",
+  "description": "Funniest one-sentence umbrella breakup excuse generator for make.fun",
+  "main": "index.js",
+  "bin": {
+    "umbrella-excuse": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "keywords": [
+    "makefun",
+    "umbrella",
+    "excuse",
+    "humor"
+  ],
+  "author": "DestriPm",
+  "license": "MIT"
+}
